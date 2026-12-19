@@ -1,0 +1,4 @@
+{"id": "D1", "split": "dev", "kind": "answerable", "query": "Какой срок хранения талонов?", "relevant_document_ids": ["DEMO-001"], "reference_excerpt": "17 суток"}
+{"id": "D2", "split": "test", "kind": "answerable", "query": "Когда готовится отчет о ремонте?", "relevant_document_ids": ["DEMO-002"], "reference_excerpt": "пяти дней"}
+{"id": "D3", "split": "test", "kind": "answerable", "query": "Во сколько начинается встреча клуба?", "relevant_document_ids": ["DEMO-003"], "reference_excerpt": "18:30"}
+{"id": "D4", "split": "test", "kind": "unanswerable", "query": "Какова высота Эвереста?", "relevant_document_ids": []}
