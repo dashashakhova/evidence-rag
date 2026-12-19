@@ -33,7 +33,7 @@ python -m evidence_rag.api --data-dir examples/demo/documents --index-dir index/
 
 Инициализация моделей требует интернета и времени. Версии закреплены в `configs/model_revisions.json`. В Colab откройте `notebooks/Final_CPU_Widgets.ipynb`, выполните ячейки последовательно. Для проверочного режима без моделей в ячейке 2 можно определить `RUN_ML=False`. Источники и статусы выводятся прямо в форме, без публичного туннеля.
 
-## Новый корпус / закрытый Dataset B
+## Новый корпус / закрытый Dataset C
 
 Укажите свою папку DOCX/TXT/MD или ZIP и новый пустой индекс (в Colab — добавьте соответствующий путь в конфигурацию `datasets` ячейки 2):
 
