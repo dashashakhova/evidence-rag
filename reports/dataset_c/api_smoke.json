@@ -1,0 +1,464 @@
+{
+  "before": {
+    "index_ready": false,
+    "status": "not_indexed",
+    "dataset": null,
+    "documents_indexed": 0,
+    "chunks_indexed": 0,
+    "mode": "extractive",
+    "datasets": [
+      "C"
+    ]
+  },
+  "index": {
+    "index_ready": true,
+    "status": "ready",
+    "dataset": "C",
+    "documents_indexed": 8,
+    "chunks_indexed": 8,
+    "errors": 0,
+    "mode": "extractive",
+    "index_seconds": 0.02,
+    "datasets": [
+      "C"
+    ]
+  },
+  "health": {
+    "index_ready": true,
+    "status": "ready",
+    "dataset": "C",
+    "documents_indexed": 8,
+    "chunks_indexed": 8,
+    "errors": 0,
+    "mode": "extractive",
+    "index_seconds": 0.02,
+    "datasets": [
+      "C"
+    ]
+  },
+  "zip_directory_equal": true,
+  "mode": "extractive",
+  "independent_test": false,
+  "rows": [
+    {
+      "question": "Сколько человек допускается в зале «Маяк»?",
+      "expected_document": "C-HALL-001",
+      "expected_excerpt": "36",
+      "check_pass": true,
+      "result": {
+        "status": "answered",
+        "answer": "«Бронирование зала «Маяк»\n1. Когда выбирать зал\nЗал «Маяк» предназначен для очных встреч и показов с общим экраном. В зале допускается не более 36 человек, включая ведущих и технических специалистов. Менять расстановку кресел можно только до открытия дверей.» [1]",
+        "citations": [
+          {
+            "chunk_id": "C-HALL-001::00001",
+            "document_id": "C-HALL-001",
+            "document_title": "Бронирование зала «Маяк»",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-HALL-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Бронирование зала «Маяк»\n1. Когда выбирать зал\nЗал «Маяк» предназначен для очных встреч и показов с общим экраном. В зале допускается не более 36 человек, включая ведущих и технических специалистов. Менять расстановку кресел можно только до открытия дверей.",
+            "source_id": "C-HALL-001"
+          }
+        ],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "lexical_evidence",
+          "coverage": 1.0,
+          "score": 1.365,
+          "candidate_count": 6
+        },
+        "sources": [
+          {
+            "chunk_id": "C-HALL-001::00001",
+            "document_id": "C-HALL-001",
+            "document_title": "Бронирование зала «Маяк»",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-HALL-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Бронирование зала «Маяк»\n1. Когда выбирать зал\nЗал «Маяк» предназначен для очных встреч и показов с общим экраном. В зале допускается не более 36 человек, включая ведущих и технических специалистов. Менять расстановку кресел можно только до открытия дверей.",
+            "source_id": "C-HALL-001"
+          }
+        ],
+        "dataset": "C",
+        "seconds": 0.03
+      }
+    },
+    {
+      "question": "На сколько человек рассчитана переговорная «Контур»?",
+      "expected_document": "C-ROOM-001",
+      "expected_excerpt": "12",
+      "check_pass": true,
+      "result": {
+        "status": "answered",
+        "answer": "«Переговорная «Контур»\n1. Кому подходит помещение\nПереговорная «Контур» рассчитана на рабочие группы до 12 человек. На столе предусмотрено подключение одного ноутбука. В комнате есть доска и настенный дисплей, но нет оборудования для записи.» [1]",
+        "citations": [
+          {
+            "chunk_id": "C-ROOM-001::00001",
+            "document_id": "C-ROOM-001",
+            "document_title": "Переговорная «Контур»",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-ROOM-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Переговорная «Контур»\n1. Кому подходит помещение\nПереговорная «Контур» рассчитана на рабочие группы до 12 человек. На столе предусмотрено подключение одного ноутбука. В комнате есть доска и настенный дисплей, но нет оборудования для записи.",
+            "source_id": "C-ROOM-001"
+          }
+        ],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "lexical_evidence",
+          "coverage": 1.0,
+          "score": 1.4316666666666666,
+          "candidate_count": 6
+        },
+        "sources": [
+          {
+            "chunk_id": "C-ROOM-001::00001",
+            "document_id": "C-ROOM-001",
+            "document_title": "Переговорная «Контур»",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-ROOM-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Переговорная «Контур»\n1. Кому подходит помещение\nПереговорная «Контур» рассчитана на рабочие группы до 12 человек. На столе предусмотрено подключение одного ноутбука. В комнате есть доска и настенный дисплей, но нет оборудования для записи.",
+            "source_id": "C-ROOM-001"
+          }
+        ],
+        "dataset": "C",
+        "seconds": 0.034
+      }
+    },
+    {
+      "question": "До какого времени подают заявку на разовый пропуск для посетителя?",
+      "expected_document": "C-GUEST-001",
+      "expected_excerpt": "14:00",
+      "check_pass": true,
+      "result": {
+        "status": "answered",
+        "answer": "«Разовый пропуск для посетителя\n1. Кого регистрируют\nПринимающий сотрудник оформляет заявку на каждого внешнего посетителя, включая приглашённых докладчиков. Участникам, подключающимся только по видеосвязи, разовый пропуск не требуется.\n2. Срок подачи\nЗаявку подают через форму «Гости» не позднее 14:00 рабочего дня, предшествующего визиту.» [1]",
+        "citations": [
+          {
+            "chunk_id": "C-GUEST-001::00001",
+            "document_id": "C-GUEST-001",
+            "document_title": "Разовый пропуск для посетителя",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-GUEST-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Разовый пропуск для посетителя\n1. Кого регистрируют\nПринимающий сотрудник оформляет заявку на каждого внешнего посетителя, включая приглашённых докладчиков. Участникам, подключающимся только по видеосвязи, разовый пропуск не требуется.\n2. Срок подачи\nЗаявку подают через форму «Гости» не позднее 14:00 рабочего дня, предшествующего визиту.",
+            "source_id": "C-GUEST-001"
+          }
+        ],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "lexical_evidence",
+          "coverage": 0.8333333333333334,
+          "score": 1.3183333333333334,
+          "candidate_count": 8
+        },
+        "sources": [
+          {
+            "chunk_id": "C-GUEST-001::00001",
+            "document_id": "C-GUEST-001",
+            "document_title": "Разовый пропуск для посетителя",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-GUEST-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Разовый пропуск для посетителя\n1. Кого регистрируют\nПринимающий сотрудник оформляет заявку на каждого внешнего посетителя, включая приглашённых докладчиков. Участникам, подключающимся только по видеосвязи, разовый пропуск не требуется.\n2. Срок подачи\nЗаявку подают через форму «Гости» не позднее 14:00 рабочего дня, предшествующего визиту.",
+            "source_id": "C-GUEST-001"
+          }
+        ],
+        "dataset": "C",
+        "seconds": 0.065
+      }
+    },
+    {
+      "question": "До какого времени направляют перечень оборудования на ввоз?",
+      "expected_document": "C-LOAD-001",
+      "expected_excerpt": "12:00",
+      "check_pass": true,
+      "result": {
+        "status": "answered",
+        "answer": "«Ввоз оборудования на площадку\n1. Область применения\nПравило действует для подрядчиков, которые доставляют стойки, колонки и другие крупные предметы через служебный вход. Для личного ноутбука участника отдельное разрешение на ввоз не оформляют.\n2. Подача перечня\nОтветственный за доставку направляет перечень на cargo@example.org до 12:00 за два рабочих дня до ввоза.» [1]",
+        "citations": [
+          {
+            "chunk_id": "C-LOAD-001::00001",
+            "document_id": "C-LOAD-001",
+            "document_title": "Ввоз оборудования на площадку",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-LOAD-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Ввоз оборудования на площадку\n1. Область применения\nПравило действует для подрядчиков, которые доставляют стойки, колонки и другие крупные предметы через служебный вход. Для личного ноутбука участника отдельное разрешение на ввоз не оформляют.\n2. Подача перечня\nОтветственный за доставку направляет перечень на cargo@example.org до 12:00 за два рабочих дня до ввоза.",
+            "source_id": "C-LOAD-001"
+          }
+        ],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "lexical_evidence",
+          "coverage": 0.8,
+          "score": 1.2118,
+          "candidate_count": 8
+        },
+        "sources": [
+          {
+            "chunk_id": "C-LOAD-001::00001",
+            "document_id": "C-LOAD-001",
+            "document_title": "Ввоз оборудования на площадку",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-LOAD-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Ввоз оборудования на площадку\n1. Область применения\nПравило действует для подрядчиков, которые доставляют стойки, колонки и другие крупные предметы через служебный вход. Для личного ноутбука участника отдельное разрешение на ввоз не оформляют.\n2. Подача перечня\nОтветственный за доставку направляет перечень на cargo@example.org до 12:00 за два рабочих дня до ввоза.",
+            "source_id": "C-LOAD-001"
+          }
+        ],
+        "dataset": "C",
+        "seconds": 0.046
+      }
+    },
+    {
+      "question": "Сколько микрофонов содержит переносной комплект звука?",
+      "expected_document": "C-KIT-001",
+      "expected_excerpt": "два ручных микрофона",
+      "check_pass": true,
+      "result": {
+        "status": "answered",
+        "answer": "«Выдача переносного комплекта звука\n1. Что входит в комплект\nОдин переносной комплект содержит приёмник, два ручных микрофона и кабель подключения. Комплект выдают целиком. По запросу к нему добавляют настольную стойку, которую отмечают отдельной строкой.» [1]",
+        "citations": [
+          {
+            "chunk_id": "C-KIT-001::00001",
+            "document_id": "C-KIT-001",
+            "document_title": "Выдача переносного комплекта звука",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-KIT-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Выдача переносного комплекта звука\n1. Что входит в комплект\nОдин переносной комплект содержит приёмник, два ручных микрофона и кабель подключения. Комплект выдают целиком. По запросу к нему добавляют настольную стойку, которую отмечают отдельной строкой.",
+            "source_id": "C-KIT-001"
+          }
+        ],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "lexical_evidence",
+          "coverage": 1.0,
+          "score": 1.465,
+          "candidate_count": 2
+        },
+        "sources": [
+          {
+            "chunk_id": "C-KIT-001::00001",
+            "document_id": "C-KIT-001",
+            "document_title": "Выдача переносного комплекта звука",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-KIT-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Выдача переносного комплекта звука\n1. Что входит в комплект\nОдин переносной комплект содержит приёмник, два ручных микрофона и кабель подключения. Комплект выдают целиком. По запросу к нему добавляют настольную стойку, которую отмечают отдельной строкой.",
+            "source_id": "C-KIT-001"
+          }
+        ],
+        "dataset": "C",
+        "seconds": 0.011
+      }
+    },
+    {
+      "question": "За сколько рабочих дней подают заявку на запись выступления?",
+      "expected_document": "C-REC-001",
+      "expected_excerpt": "четыре рабочих дня",
+      "check_pass": true,
+      "result": {
+        "status": "answered",
+        "answer": "«Согласование видеозаписи выступления\n1. Отдельная заявка\nДля записи выступления координатор подаёт отдельную заявку через форму «Видеозапись» за четыре рабочих дня до события. В заявке перечисляют выступления, которые требуется сохранить, и указывают цель записи.» [1]",
+        "citations": [
+          {
+            "chunk_id": "C-REC-001::00001",
+            "document_id": "C-REC-001",
+            "document_title": "Согласование видеозаписи выступления",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-REC-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Согласование видеозаписи выступления\n1. Отдельная заявка\nДля записи выступления координатор подаёт отдельную заявку через форму «Видеозапись» за четыре рабочих дня до события. В заявке перечисляют выступления, которые требуется сохранить, и указывают цель записи.",
+            "source_id": "C-REC-001"
+          }
+        ],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "lexical_evidence",
+          "coverage": 0.8333333333333334,
+          "score": 1.2783333333333335,
+          "candidate_count": 8
+        },
+        "sources": [
+          {
+            "chunk_id": "C-REC-001::00001",
+            "document_id": "C-REC-001",
+            "document_title": "Согласование видеозаписи выступления",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-REC-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Согласование видеозаписи выступления\n1. Отдельная заявка\nДля записи выступления координатор подаёт отдельную заявку через форму «Видеозапись» за четыре рабочих дня до события. В заявке перечисляют выступления, которые требуется сохранить, и указывают цель записи.",
+            "source_id": "C-REC-001"
+          }
+        ],
+        "dataset": "C",
+        "seconds": 0.061
+      }
+    },
+    {
+      "question": "Сколько дней хранят исходную видеозапись?",
+      "expected_document": "C-STORE-001",
+      "expected_excerpt": "14 календарных дней",
+      "check_pass": true,
+      "result": {
+        "status": "answered",
+        "answer": "«Сроки хранения медиаматериалов\n1. Исходные файлы\nИсходную видеозапись хранят 14 календарных дней с момента загрузки в рабочее хранилище. Время окончания показа и дата монтажа не меняют начало отсчёта. По истечении срока исходник автоматически удаляется.» [1]",
+        "citations": [
+          {
+            "chunk_id": "C-STORE-001::00001",
+            "document_id": "C-STORE-001",
+            "document_title": "Сроки хранения медиаматериалов",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-STORE-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Сроки хранения медиаматериалов\n1. Исходные файлы\nИсходную видеозапись хранят 14 календарных дней с момента загрузки в рабочее хранилище. Время окончания показа и дата монтажа не меняют начало отсчёта. По истечении срока исходник автоматически удаляется.",
+            "source_id": "C-STORE-001"
+          }
+        ],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "lexical_evidence",
+          "coverage": 1.0,
+          "score": 1.4316666666666666,
+          "candidate_count": 4
+        },
+        "sources": [
+          {
+            "chunk_id": "C-STORE-001::00001",
+            "document_id": "C-STORE-001",
+            "document_title": "Сроки хранения медиаматериалов",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-STORE-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "Сроки хранения медиаматериалов\n1. Исходные файлы\nИсходную видеозапись хранят 14 календарных дней с момента загрузки в рабочее хранилище. Время окончания показа и дата монтажа не меняют начало отсчёта. По истечении срока исходник автоматически удаляется.",
+            "source_id": "C-STORE-001"
+          }
+        ],
+        "dataset": "C",
+        "seconds": 0.018
+      }
+    },
+    {
+      "question": "За сколько минут до начала эфира проверяют подключение?",
+      "expected_document": "C-STREAM-001",
+      "expected_excerpt": "20 минут",
+      "check_pass": true,
+      "result": {
+        "status": "answered",
+        "answer": "«В этом режиме запись не создаётся. Ссылка на эфир прекращает действовать после завершения сеанса и не позволяет посмотреть событие позже.\n2. Проверка подключения\nЗа 20 минут до начала эфира ведущий и оператор проверяют звук, изображение и показ слайдов.» [1]",
+        "citations": [
+          {
+            "chunk_id": "C-STREAM-001::00001",
+            "document_id": "C-STREAM-001",
+            "document_title": "Прямой эфир без записи",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-STREAM-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "В этом режиме запись не создаётся. Ссылка на эфир прекращает действовать после завершения сеанса и не позволяет посмотреть событие позже.\n2. Проверка подключения\nЗа 20 минут до начала эфира ведущий и оператор проверяют звук, изображение и показ слайдов.",
+            "source_id": "C-STREAM-001"
+          }
+        ],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "lexical_evidence",
+          "coverage": 1.0,
+          "score": 1.5150000000000001,
+          "candidate_count": 8
+        },
+        "sources": [
+          {
+            "chunk_id": "C-STREAM-001::00001",
+            "document_id": "C-STREAM-001",
+            "document_title": "Прямой эфир без записи",
+            "source_type": "local",
+            "path": "Dataset_C/documents/C-STREAM-001.docx",
+            "locator": {
+              "block_start": 1,
+              "block_end": 9
+            },
+            "quote": "В этом режиме запись не создаётся. Ссылка на эфир прекращает действовать после завершения сеанса и не позволяет посмотреть событие позже.\n2. Проверка подключения\nЗа 20 минут до начала эфира ведущий и оператор проверяют звук, изображение и показ слайдов.",
+            "source_id": "C-STREAM-001"
+          }
+        ],
+        "dataset": "C",
+        "seconds": 0.049
+      }
+    },
+    {
+      "question": "Каков серийный номер личного холодильника директора?",
+      "expected_document": null,
+      "expected_excerpt": null,
+      "check_pass": true,
+      "result": {
+        "status": "insufficient_evidence",
+        "answer": "Недостаточно подтвержденных данных для ответа.",
+        "citations": [],
+        "external_status": "disabled",
+        "mode": "extractive",
+        "diagnostic": {
+          "reason": "insufficient_lexical_support",
+          "candidate_count": 2
+        },
+        "sources": [],
+        "dataset": "C",
+        "seconds": 0.008
+      }
+    }
+  ]
+}

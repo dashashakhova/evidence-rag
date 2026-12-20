@@ -1,0 +1,104 @@
+{
+  "archive_sha256": "519d63fa8ad8f01befdb6b4538f4566a78adfcb8913fd22f19a461ed8ce115a6",
+  "archive_crc_error": null,
+  "manifest_records": 88,
+  "docx_files": 88,
+  "ok": 88,
+  "errors": [],
+  "duplicate_ids": [],
+  "duplicate_archive_names": [],
+  "unlisted_files": [],
+  "topics": {
+    "Кадровые документы": 21,
+    "ПДн норматив": 17,
+    "Реестр АС и ПО": 12,
+    "Инфобезопасность": 6,
+    "Техподдержка": 32
+  },
+  "source_formats": {
+    "pdf": 33,
+    "pdf_ocr": 24,
+    "doc": 6,
+    "docx": 25
+  },
+  "ocr": {
+    "False": 64,
+    "True": 24
+  },
+  "transforms": {
+    "anon_dict": 88,
+    "email_mapping": 88,
+    "docx_clean": 88,
+    "focused_cleanup": 88
+  },
+  "duplicate_text_groups": [],
+  "totals": {
+    "bytes": 3912322,
+    "paragraphs": 31812,
+    "nonempty_paragraphs": 31408,
+    "chars": 1799034,
+    "words": 196733,
+    "tables": 378,
+    "table_rows": 861,
+    "table_cells": 2556,
+    "numbered_paragraphs": 0,
+    "heading_styles": 88,
+    "media_files": 0,
+    "header_footer_parts": 0,
+    "replacement_chars": 0,
+    "numbered_text_paragraphs": 4169
+  },
+  "docs_with": {
+    "tables": 27,
+    "heading_styles": 88,
+    "numbered_paragraphs": 0,
+    "numbered_text_paragraphs": 59,
+    "media_files": 0,
+    "header_footer_parts": 0,
+    "replacement_chars": 0
+  },
+  "shortest": [
+    [
+      420,
+      "A-SUP-030"
+    ],
+    [
+      585,
+      "A-SUP-019"
+    ],
+    [
+      692,
+      "A-SUP-029"
+    ],
+    [
+      775,
+      "A-SUP-033"
+    ],
+    [
+      920,
+      "A-SUP-012"
+    ]
+  ],
+  "longest": [
+    [
+      168278,
+      "A-REG-001"
+    ],
+    [
+      117047,
+      "A-SEC-004"
+    ],
+    [
+      105946,
+      "A-HR-009"
+    ],
+    [
+      89802,
+      "A-HR-019"
+    ],
+    [
+      88267,
+      "A-HR-005"
+    ]
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "documents": 88,
+  "chunks": 1462,
+  "errors": 0,
+  "questions": 22,
+  "local_citations_verified": 14,
+  "local_citations_total": 14,
+  "details": [
+    {
+      "id": "Q01",
+      "chunk_id": "A-HR-016::00002",
+      "verified": true
+    },
+    {
+      "id": "Q02",
+      "chunk_id": "A-HR-008::00002",
+      "verified": true
+    },
+    {
+      "id": "Q03",
+      "chunk_id": "A-REG-001::00047",
+      "verified": true
+    },
+    {
+      "id": "Q04",
+      "chunk_id": "A-REG-005::00001",
+      "verified": true
+    },
+    {
+      "id": "Q05",
+      "chunk_id": "A-SUP-018::00001",
+      "verified": true
+    },
+    {
+      "id": "Q06",
+      "chunk_id": "A-SUP-030::00001",
+      "verified": true
+    },
+    {
+      "id": "Q07",
+      "chunk_id": "A-SEC-002::00010",
+      "verified": true
+    },
+    {
+      "id": "Q08",
+      "chunk_id": "A-PDN-016::00002",
+      "verified": true
+    },
+    {
+      "id": "Q09",
+      "chunk_id": "A-SUP-006::00001",
+      "verified": true
+    },
+    {
+      "id": "Q10",
+      "chunk_id": "A-SUP-012::00001",
+      "verified": true
+    },
+    {
+      "id": "Q11",
+      "chunk_id": "A-SUP-020::00001",
+      "verified": true
+    },
+    {
+      "id": "Q12",
+      "chunk_id": "A-SUP-025::00001",
+      "verified": true
+    },
+    {
+      "id": "Q13",
+      "chunk_id": "A-PDN-009::00001",
+      "verified": true
+    },
+    {
+      "id": "Q16",
+      "chunk_id": "A-SUP-027::00001",
+      "verified": true
+    }
+  ],
+  "external_citations": [
+    {
+      "id": "E1",
+      "url": "https://ru.wikipedia.org/?curid=164924",
+      "external_status": "ok",
+      "raw_external_payload_available": false
+    },
+    {
+      "id": "E2",
+      "url": "https://ru.wikipedia.org/?curid=2856094",
+      "external_status": "ok",
+      "raw_external_payload_available": false
+    }
+  ],
+  "median_seconds": 5.864012458500042,
+  "total_seconds": 141.2591500320002
+}

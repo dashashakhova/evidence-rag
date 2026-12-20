@@ -1,0 +1,45 @@
+test_invalid (test_audit.AuditTests.test_invalid) ... ok
+test_normalization (test_audit.AuditTests.test_normalization) ... ok
+test_table (test_audit.AuditTests.test_table) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+PASS test_advanced test_answer
+PASS test_advanced test_bad_quote
+PASS test_advanced test_dense
+PASS test_advanced test_empty
+PASS test_advanced test_external
+PASS test_advanced test_failure
+PASS test_advanced test_hybrid
+PASS test_advanced test_privacy
+PASS test_api test_corpus_flat_without_manifest
+PASS test_api test_corpus_readme_and_id
+PASS test_api test_http_lifecycle
+PASS test_benchmark test_benchmark
+PASS test_core test_bad_file
+PASS test_core test_chunk
+PASS test_core test_manifest_hash
+PASS test_core test_metrics
+PASS test_core test_order
+PASS test_core test_transfer
+PASS test_guarded test_guard_handles_invalid_choice
+PASS test_guarded test_guard_refuses_without_call
+PASS test_guarded test_guard_remapping
+PASS test_guarded test_guard_valid
+PASS test_rc2 test_embedding_cache
+PASS test_rc2 test_external_fixture
+PASS test_rc2 test_extractive_real_quote
+PASS test_rc2 test_failure_with_real_selector
+PASS test_rc2 test_invalid_quote_not_abstention
+PASS test_rc2 test_legacy_invalid_json
+PASS test_rc2 test_missing_fact
+PASS test_rc2 test_selection_id
+PASS test_rc2 test_selection_invalid_id
+PASS test_rc2 test_selection_zero
+PASS test_rc2 test_short_literal
+PASS test_release test_generation_failure
+PASS test_release test_hash_changes
+PASS test_release test_new_zip_and_directory
+39 passed, 0 failed (stdlib direct runner, not pytest)

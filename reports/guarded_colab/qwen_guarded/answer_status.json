@@ -1,0 +1,26 @@
+{
+  "answerable": {
+    "n": 16,
+    "answered": 14,
+    "insufficient_evidence": 2,
+    "generation_invalid": 0,
+    "generation_unavailable": 0,
+    "refused": 2
+  },
+  "unanswerable": {
+    "n": 4,
+    "answered": 0,
+    "insufficient_evidence": 4,
+    "generation_invalid": 0,
+    "generation_unavailable": 0,
+    "refused": 4
+  },
+  "external": {
+    "n": 2,
+    "answered": 2,
+    "insufficient_evidence": 0,
+    "generation_invalid": 0,
+    "generation_unavailable": 0,
+    "refused": 0
+  }
+}

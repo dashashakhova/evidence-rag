@@ -1,0 +1,46 @@
+Q01 answered lexical_evidence 0.14
+Q02 answered lexical_evidence 0.11
+Q03 answered lexical_evidence 0.14
+Q04 answered lexical_evidence 0.37
+Q05 answered lexical_evidence 0.22
+Q06 answered lexical_evidence 0.04
+Q07 answered lexical_evidence 0.12
+Q08 answered lexical_evidence 0.29
+Q09 answered lexical_evidence 0.11
+Q10 answered lexical_evidence 0.13
+Q11 answered lexical_evidence 0.14
+Q12 answered lexical_evidence 0.18
+Q13 answered lexical_evidence 0.3
+Q14 insufficient_evidence insufficient_lexical_support 0.1
+Q15 insufficient_evidence insufficient_lexical_support 0.1
+Q16 answered lexical_evidence 0.16
+N1 insufficient_evidence insufficient_lexical_support 0.24
+N2 insufficient_evidence insufficient_lexical_support 0.2
+N3 insufficient_evidence insufficient_lexical_support 0.14
+N4 insufficient_evidence insufficient_lexical_support 0.2
+{
+  "answerable": {
+    "n": 16,
+    "answered": 14,
+    "insufficient_evidence": 2,
+    "generation_invalid": 0,
+    "generation_unavailable": 0,
+    "refused": 2
+  },
+  "unanswerable": {
+    "n": 4,
+    "answered": 0,
+    "insufficient_evidence": 4,
+    "generation_invalid": 0,
+    "generation_unavailable": 0,
+    "refused": 4
+  },
+  "external": {
+    "n": 0,
+    "answered": 0,
+    "insufficient_evidence": 0,
+    "generation_invalid": 0,
+    "generation_unavailable": 0,
+    "refused": 0
+  }
+}

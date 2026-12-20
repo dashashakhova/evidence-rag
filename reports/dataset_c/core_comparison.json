@@ -1,0 +1,18 @@
+{
+  "core_files_unchanged": {
+    "src/evidence_rag/ingestion.py": "3bc25c790091366434cdcb20707def4e64c9a41c7f6de5febe53f52b383d4688",
+    "src/evidence_rag/contracts.py": "ac0993331d08e6ac52ad20950f41fd575c41f0af924e2c3571e41cbca8b75e28",
+    "src/evidence_rag/retrieval.py": "8b975a6e4535491e6c6b2f0f97338f5faab4eb44f327d88fa1c2d2716b5756fe",
+    "src/evidence_rag/advanced.py": "e8a80740f521502c756f9bc57e3e9db416c153b0be84ae49296650161c40abdc",
+    "src/evidence_rag/answer.py": "de215d0652202a23f48fbd7a02deca1e589a6e38f082ad7629aac3912c615aea",
+    "src/evidence_rag/evidence.py": "e80926357cdb6ab82813ad8aa68e3d1d8ec3146f5edf9031cb7bde5270c7f81a",
+    "src/evidence_rag/guarded_selector.py": "763c3dbfa7bd6a531ca59eec549f9f6a50cf493da290cf33895b661ab33d78c2",
+    "src/evidence_rag/external.py": "7f3c7ff1acddb85e0d665cfe0caee0024611c890462de14bf504f26c0cb64a45",
+    "src/evidence_rag/evaluation.py": "eb62eebbda592ad6836635ae20322c4e3136f5aadae2b13d92e07723fb879e69",
+    "src/evidence_rag/benchmark.py": "8d2c1acab543bb6bd76bc294a20ec6c20bdd2bba8a913e2a95f5c9a11df263af"
+  },
+  "model_revisions_unchanged": true,
+  "dataset_A_exact_chunks_equal": true,
+  "dataset_A_documents": 88,
+  "dataset_A_chunks": 1462
+}

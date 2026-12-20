@@ -1,0 +1,449 @@
+{
+  "documents": 88,
+  "chunks": 1462,
+  "processed": [
+    {
+      "id": "A-HR-001",
+      "path": "Dataset_A/documents/A-HR-001.docx",
+      "chunks": 15
+    },
+    {
+      "id": "A-HR-002",
+      "path": "Dataset_A/documents/A-HR-002.docx",
+      "chunks": 20
+    },
+    {
+      "id": "A-HR-003",
+      "path": "Dataset_A/documents/A-HR-003.docx",
+      "chunks": 8
+    },
+    {
+      "id": "A-HR-004",
+      "path": "Dataset_A/documents/A-HR-004.docx",
+      "chunks": 5
+    },
+    {
+      "id": "A-HR-005",
+      "path": "Dataset_A/documents/A-HR-005.docx",
+      "chunks": 71
+    },
+    {
+      "id": "A-HR-006",
+      "path": "Dataset_A/documents/A-HR-006.docx",
+      "chunks": 48
+    },
+    {
+      "id": "A-HR-007",
+      "path": "Dataset_A/documents/A-HR-007.docx",
+      "chunks": 61
+    },
+    {
+      "id": "A-HR-008",
+      "path": "Dataset_A/documents/A-HR-008.docx",
+      "chunks": 13
+    },
+    {
+      "id": "A-HR-009",
+      "path": "Dataset_A/documents/A-HR-009.docx",
+      "chunks": 85
+    },
+    {
+      "id": "A-HR-010",
+      "path": "Dataset_A/documents/A-HR-010.docx",
+      "chunks": 15
+    },
+    {
+      "id": "A-HR-011",
+      "path": "Dataset_A/documents/A-HR-011.docx",
+      "chunks": 33
+    },
+    {
+      "id": "A-HR-012",
+      "path": "Dataset_A/documents/A-HR-012.docx",
+      "chunks": 19
+    },
+    {
+      "id": "A-HR-013",
+      "path": "Dataset_A/documents/A-HR-013.docx",
+      "chunks": 10
+    },
+    {
+      "id": "A-HR-014",
+      "path": "Dataset_A/documents/A-HR-014.docx",
+      "chunks": 40
+    },
+    {
+      "id": "A-HR-015",
+      "path": "Dataset_A/documents/A-HR-015.docx",
+      "chunks": 50
+    },
+    {
+      "id": "A-HR-016",
+      "path": "Dataset_A/documents/A-HR-016.docx",
+      "chunks": 11
+    },
+    {
+      "id": "A-HR-017",
+      "path": "Dataset_A/documents/A-HR-017.docx",
+      "chunks": 4
+    },
+    {
+      "id": "A-HR-018",
+      "path": "Dataset_A/documents/A-HR-018.docx",
+      "chunks": 45
+    },
+    {
+      "id": "A-HR-019",
+      "path": "Dataset_A/documents/A-HR-019.docx",
+      "chunks": 72
+    },
+    {
+      "id": "A-HR-020",
+      "path": "Dataset_A/documents/A-HR-020.docx",
+      "chunks": 19
+    },
+    {
+      "id": "A-HR-021",
+      "path": "Dataset_A/documents/A-HR-021.docx",
+      "chunks": 16
+    },
+    {
+      "id": "A-PDN-001",
+      "path": "Dataset_A/documents/A-PDN-001.docx",
+      "chunks": 43
+    },
+    {
+      "id": "A-PDN-002",
+      "path": "Dataset_A/documents/A-PDN-002.docx",
+      "chunks": 37
+    },
+    {
+      "id": "A-PDN-003",
+      "path": "Dataset_A/documents/A-PDN-003.docx",
+      "chunks": 8
+    },
+    {
+      "id": "A-PDN-004",
+      "path": "Dataset_A/documents/A-PDN-004.docx",
+      "chunks": 44
+    },
+    {
+      "id": "A-PDN-005",
+      "path": "Dataset_A/documents/A-PDN-005.docx",
+      "chunks": 6
+    },
+    {
+      "id": "A-PDN-006",
+      "path": "Dataset_A/documents/A-PDN-006.docx",
+      "chunks": 22
+    },
+    {
+      "id": "A-PDN-007",
+      "path": "Dataset_A/documents/A-PDN-007.docx",
+      "chunks": 7
+    },
+    {
+      "id": "A-PDN-008",
+      "path": "Dataset_A/documents/A-PDN-008.docx",
+      "chunks": 6
+    },
+    {
+      "id": "A-PDN-009",
+      "path": "Dataset_A/documents/A-PDN-009.docx",
+      "chunks": 13
+    },
+    {
+      "id": "A-PDN-010",
+      "path": "Dataset_A/documents/A-PDN-010.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-PDN-011",
+      "path": "Dataset_A/documents/A-PDN-011.docx",
+      "chunks": 5
+    },
+    {
+      "id": "A-PDN-012",
+      "path": "Dataset_A/documents/A-PDN-012.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-PDN-013",
+      "path": "Dataset_A/documents/A-PDN-013.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-PDN-014",
+      "path": "Dataset_A/documents/A-PDN-014.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-PDN-015",
+      "path": "Dataset_A/documents/A-PDN-015.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-PDN-016",
+      "path": "Dataset_A/documents/A-PDN-016.docx",
+      "chunks": 7
+    },
+    {
+      "id": "A-PDN-017",
+      "path": "Dataset_A/documents/A-PDN-017.docx",
+      "chunks": 26
+    },
+    {
+      "id": "A-REG-001",
+      "path": "Dataset_A/documents/A-REG-001.docx",
+      "chunks": 134
+    },
+    {
+      "id": "A-REG-002",
+      "path": "Dataset_A/documents/A-REG-002.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-REG-003",
+      "path": "Dataset_A/documents/A-REG-003.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-REG-004",
+      "path": "Dataset_A/documents/A-REG-004.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-REG-005",
+      "path": "Dataset_A/documents/A-REG-005.docx",
+      "chunks": 9
+    },
+    {
+      "id": "A-REG-006",
+      "path": "Dataset_A/documents/A-REG-006.docx",
+      "chunks": 65
+    },
+    {
+      "id": "A-REG-007",
+      "path": "Dataset_A/documents/A-REG-007.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-REG-008",
+      "path": "Dataset_A/documents/A-REG-008.docx",
+      "chunks": 7
+    },
+    {
+      "id": "A-REG-009",
+      "path": "Dataset_A/documents/A-REG-009.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-REG-010",
+      "path": "Dataset_A/documents/A-REG-010.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-REG-011",
+      "path": "Dataset_A/documents/A-REG-011.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-REG-012",
+      "path": "Dataset_A/documents/A-REG-012.docx",
+      "chunks": 9
+    },
+    {
+      "id": "A-SEC-001",
+      "path": "Dataset_A/documents/A-SEC-001.docx",
+      "chunks": 52
+    },
+    {
+      "id": "A-SEC-002",
+      "path": "Dataset_A/documents/A-SEC-002.docx",
+      "chunks": 18
+    },
+    {
+      "id": "A-SEC-003",
+      "path": "Dataset_A/documents/A-SEC-003.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-SEC-004",
+      "path": "Dataset_A/documents/A-SEC-004.docx",
+      "chunks": 94
+    },
+    {
+      "id": "A-SEC-005",
+      "path": "Dataset_A/documents/A-SEC-005.docx",
+      "chunks": 18
+    },
+    {
+      "id": "A-SEC-006",
+      "path": "Dataset_A/documents/A-SEC-006.docx",
+      "chunks": 35
+    },
+    {
+      "id": "A-SUP-001",
+      "path": "Dataset_A/documents/A-SUP-001.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-SUP-002",
+      "path": "Dataset_A/documents/A-SUP-002.docx",
+      "chunks": 11
+    },
+    {
+      "id": "A-SUP-003",
+      "path": "Dataset_A/documents/A-SUP-003.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-SUP-004",
+      "path": "Dataset_A/documents/A-SUP-004.docx",
+      "chunks": 13
+    },
+    {
+      "id": "A-SUP-005",
+      "path": "Dataset_A/documents/A-SUP-005.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-SUP-006",
+      "path": "Dataset_A/documents/A-SUP-006.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-SUP-007",
+      "path": "Dataset_A/documents/A-SUP-007.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-SUP-008",
+      "path": "Dataset_A/documents/A-SUP-008.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-009",
+      "path": "Dataset_A/documents/A-SUP-009.docx",
+      "chunks": 12
+    },
+    {
+      "id": "A-SUP-010",
+      "path": "Dataset_A/documents/A-SUP-010.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-SUP-011",
+      "path": "Dataset_A/documents/A-SUP-011.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-012",
+      "path": "Dataset_A/documents/A-SUP-012.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-013",
+      "path": "Dataset_A/documents/A-SUP-013.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-SUP-015",
+      "path": "Dataset_A/documents/A-SUP-015.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-016",
+      "path": "Dataset_A/documents/A-SUP-016.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-017",
+      "path": "Dataset_A/documents/A-SUP-017.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-018",
+      "path": "Dataset_A/documents/A-SUP-018.docx",
+      "chunks": 8
+    },
+    {
+      "id": "A-SUP-019",
+      "path": "Dataset_A/documents/A-SUP-019.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-020",
+      "path": "Dataset_A/documents/A-SUP-020.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-SUP-021",
+      "path": "Dataset_A/documents/A-SUP-021.docx",
+      "chunks": 4
+    },
+    {
+      "id": "A-SUP-022",
+      "path": "Dataset_A/documents/A-SUP-022.docx",
+      "chunks": 3
+    },
+    {
+      "id": "A-SUP-023",
+      "path": "Dataset_A/documents/A-SUP-023.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-024",
+      "path": "Dataset_A/documents/A-SUP-024.docx",
+      "chunks": 5
+    },
+    {
+      "id": "A-SUP-025",
+      "path": "Dataset_A/documents/A-SUP-025.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-026",
+      "path": "Dataset_A/documents/A-SUP-026.docx",
+      "chunks": 5
+    },
+    {
+      "id": "A-SUP-027",
+      "path": "Dataset_A/documents/A-SUP-027.docx",
+      "chunks": 2
+    },
+    {
+      "id": "A-SUP-028",
+      "path": "Dataset_A/documents/A-SUP-028.docx",
+      "chunks": 5
+    },
+    {
+      "id": "A-SUP-029",
+      "path": "Dataset_A/documents/A-SUP-029.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-030",
+      "path": "Dataset_A/documents/A-SUP-030.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-031",
+      "path": "Dataset_A/documents/A-SUP-031.docx",
+      "chunks": 6
+    },
+    {
+      "id": "A-SUP-032",
+      "path": "Dataset_A/documents/A-SUP-032.docx",
+      "chunks": 1
+    },
+    {
+      "id": "A-SUP-033",
+      "path": "Dataset_A/documents/A-SUP-033.docx",
+      "chunks": 1
+    }
+  ],
+  "errors": [],
+  "chunk_size": 1500,
+  "overlap": 250
+}

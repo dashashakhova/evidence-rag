@@ -2,13 +2,16 @@
   "files": {
     "configs/baseline.json": "ef41c6fc691a7e9ec06c827f9d1b9e31e50736daf5595c60319ca8c7ff384093",
     "configs/model_revisions.json": "be6f836d78f7f6e7ee400e16b4e217496427630edf28a1ab0366d5c741a144cd",
-    "eval/questions.jsonl": "396b0d53c4392edfcb595110183a8f432e5ea48a7ec58f207cef091a8f94e7c1",
-    "notebooks/Final_CPU_Widgets.ipynb": "0869b5ef28de23acaf552beaf9358b7465a242661e7c1153f453041cc8ef7eff",
+    "eval/questions.jsonl": "7a6dd05548b540738b2a878c7107ebc9c49a60bfeac854c3dfd4052e06f949ca",
+    "notebooks/Final_CPU_Widgets.ipynb": "07c0a6c9cd95e4e132898df57e78562dea64c2552b02ba6ed4189e09dba79064",
     "pyproject.toml": "5273e5dbcb6d4745df1418e6aefded24241e927c8f93a21f6d2571e2f0a1be23",
     "scripts/audit_dataset.py": "0fd3ae023a4add0ff31890de8b94329e2f320d7090573987f578c97fc1606a3d",
-    "scripts/evaluate.py": "b6e3376c9a927ceefc6bc05857cf48a84fc060d5c25d332de4c392888c68388a",
+    "scripts/check_dataset_c.py": "2b46fd8c5f9df117d3ed4dadfc41b9971bb4ddcad36f55458ff77d8a5b62f351",
+    "scripts/diagnose_rc2.py": "51b4aae469267d442dd9bdba28055dd0d33957447bea0ac15ebb2af4965847f2",
+    "scripts/evaluate.py": "9941699eeef21b7a91aef9415501c295f4f7374295df7ea11e72e5427fa94ff9",
     "scripts/run_local_tests.py": "8f76633b79d5b7833a6d813f0a1cbf78f762e3b129a612da9e7a6924b2bc4007",
     "scripts/serve.py": "61fb0232f0b70c29838b79233db3b0dcac7abbeecc48f7fa53aa4df998c13461",
+    "scripts/verify_colab_results.py": "e5e4f262a1d7835084821b1b1f66aba043c8fd766d9c7fcba646d92e0751115d",
     "src/evidence_rag/__init__.py": "e662a1ad9286976c19cd6bf6e8884232ec18e7ad7f3f49f7807d052f8b4ecd5f",
     "src/evidence_rag/__main__.py": "cca4465e607e1c42254fbf0228eea56fcd1e7ee78c1e184a6b6c275fde45b02f",
     "src/evidence_rag/advanced.py": "e8a80740f521502c756f9bc57e3e9db416c153b0be84ae49296650161c40abdc",
@@ -25,7 +28,7 @@
     "src/evidence_rag/release.py": "072d17b7f0f66ddac32ac52f32523abdac46e65cbc5c8452a1ab7be2655f1b64",
     "src/evidence_rag/retrieval.py": "8b975a6e4535491e6c6b2f0f97338f5faab4eb44f327d88fa1c2d2716b5756fe",
     "src/evidence_rag/ui.py": "2fd18bc0125c453ecb0edb8bbe75c492594fc9964890171f258096b041e11ba7",
-    "src/evidence_rag/web/index.html": "089ecd68722300902ea1db40c079676b66258749639ce55def8c99d2a1e7bbcb",
+    "src/evidence_rag/web/index.html": "109a795db270b8fa0f414b83d0f0fb3e1fd32772b61be7f42938f205425fd6a3",
     "tests/test_advanced.py": "7057c5a656335f0b83929d15289bcca581c99402934733575d53133d56b063de",
     "tests/test_api.py": "78858504454a9de3883892f5d68d42a4df36e85abe4b939a55e9b1f373045031",
     "tests/test_audit.py": "664c77ae84bc950e8f5e7735fb49af887e350babbdba03446ed0c57835781966",
@@ -34,5 +37,9 @@
     "tests/test_guarded.py": "f14dfedc0d4eba6e3b9198c08cfcf55319df4d661efd3b9321c32625ce8c4543",
     "tests/test_rc2.py": "8c4ba65c6290187199cf71b1116552ab837d0dc9cba785920a8188693a000ce3",
     "tests/test_release.py": "21d43c1e1fbbd148df1bf7962ecf7cb6ab55b9fd97d92f503ea9596e45afcf28"
+  },
+  "model_revisions": {
+    "embedding": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "generation": "7ae557604adf67be50417f59c2c2f167def9a775"
   }
 }

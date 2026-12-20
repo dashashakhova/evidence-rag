@@ -1,0 +1,42 @@
+[
+  {
+    "type": "answer_status_mismatch",
+    "id": "Q14",
+    "split": "test",
+    "kind": "answerable",
+    "query": "Какое действие запрашивается в приложении 3 к положению о реестре АС?",
+    "engine": "bm25",
+    "mode": "extractive",
+    "status": "insufficient_evidence",
+    "external_status": "disabled",
+    "seconds": 0.329662514000006,
+    "answer": "Недостаточно подтвержденных данных для ответа.",
+    "citations": "[]",
+    "gold_document_match": false,
+    "diagnostic": "{\"reason\": \"insufficient_lexical_support\", \"candidate_count\": 8}",
+    "reference": "ной системы\nв Реестре АС Организация «Альфа»\n«_____» __________________ 20__ г.\nПрошу зарегистрировать в Реестре АС Организация «Альфа» следующую автоматизированную систему:\nID | Дата регистрации | Полное и краткое наименование АС | Целевой БП для автоматизации | Цель Создания АС | Заказчик АС | Владелец Продукта | Владелец АС | Разработч",
+    "correctness": "",
+    "relevance": "",
+    "review_notes": ""
+  },
+  {
+    "type": "answer_status_mismatch",
+    "id": "Q15",
+    "split": "test",
+    "kind": "answerable",
+    "query": "Какое действие запрашивается в приложении 4 к положению о реестре АС?",
+    "engine": "bm25",
+    "mode": "extractive",
+    "status": "insufficient_evidence",
+    "external_status": "disabled",
+    "seconds": 0.29753696899999227,
+    "answer": "Недостаточно подтвержденных данных для ответа.",
+    "citations": "[]",
+    "gold_document_match": false,
+    "diagnostic": "{\"reason\": \"insufficient_lexical_support\", \"candidate_count\": 8}",
+    "reference": "рованную АС\nв Реестре АС Организация «Альфа»\n«_____» __________________ 20__ г.\nПрошу внести следующие изменения в сведения об автоматизированной системе, зарегистрированной в Реестре АС Организация «Альфа» за № (ID)___ от «_____» __________ 20__ г.:\n№\nп/п | Полное наименование АС | Каткое наименование АС (при наличии) | Изменяемый параме",
+    "correctness": "",
+    "relevance": "",
+    "review_notes": ""
+  }
+]

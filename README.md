@@ -1,58 +1,59 @@
 # EvidenceRAG
 
-Воспроизводимый CPU-прототип RAG с локальной базой знаний, проверяемыми цитатами, механизмом отказа и внешним источником. Разработка в рамках проектного практикума 2026. Основной интерфейс — ipywidgets в Google Colab, сервер — HTTP API. Публичный репозиторий не содержит выданных заказчиком документов, разметки, цитат и сырых отчетов. Для демонстрации приложены **вымышленные учебные данные**.
+RAG-система с локальной базой знаний и внешним источником. Кейс 4, проектный практикум 2026.
 
-## Быстрый запуск без загрузки моделей
+## Архитектура
+- Python 3.10+, CPU; BM25 и multilingual-e5-small, гибридный поиск (RRF).
+- Qwen2.5-0.5B-Instruct (GuardedQwen) выбирает подтверждающую цитату. При недостатке доказательств система отказывается от ответа.
+- Wikipedia API — отдельный публичный запрос; локальные документы не передаются внешнему источнику.
+- HTTP API, интерфейс ipywidgets в Google Colab, локальный веб-интерфейс.
 
-Python 3.10+:
+Ревизии моделей закреплены в `configs/model_revisions.json`. [Архитектура](docs/architecture.md).
+
+## Запуск
+
+**Colab:** [Final_CPU_Widgets.ipynb](https://colab.research.google.com/github/dashashakhova/evidence-rag/blob/main/notebooks/Final_CPU_Widgets.ipynb). Ячейки 1–4: подготовка, индексация, контрольные запросы и интерфейс. A и C доступны из репозитория; для B предусмотрена отдельная ячейка загрузки (при наличии архива). `RUN_ML=False` — резервный экстрактивный режим без моделей.
+
+**Локально:**
+
+```bash
+python -m pip install -e '.[ml]'
+python -m evidence_rag.api --data-dir datasets/Dataset_C.zip --index-dir index/c --port 8000
+```
+
+```bash
+curl -X POST http://127.0.0.1:8000/index
+curl http://127.0.0.1:8000/health
+curl -X POST http://127.0.0.1:8000/ask -H 'Content-Type: application/json' -d '{"question":"Сколько человек допускается в зале «Маяк»?"}'
+```
+
+UI: http://127.0.0.1:8000/. Для смены корпуса — `--data-dir` (ZIP или каталог DOCX/TXT/MD) и новый `--index-dir`. Опция `--offline` запускает BM25 + ExtractiveGenerator. Параметры поиска и модели при смене корпуса не меняются.
+
+## Результаты
+
+Dataset A: 88 документов, 1462 чанка, 0 ошибок. Предварительная test-выборка (10 размеченных вопросов, @5):
+
+| Метод | Recall | MRR | nDCG |
+|---|---:|---:|---:|
+| BM25 | 1.000 | 0.850 | 0.889 |
+| Dense | 1.000 | 1.000 | 1.000 |
+| Hybrid | 1.000 | 0.950 | 0.963 |
+
+Hybrid выбран по dev-выборке. Ответы GuardedQwen: 14/16 локальных, 4/4 корректных отказа, 2/2 внешних ответа (один частичный). 14/14 локальных цитат подтверждены по исходным документам. Строгая ручная оценка команды — 19/22; выборка небольшая, оценка не независимая.
+
+Dataset C: 8 документов, 8 чанков, 0 ошибок; 9/9 технических сценариев в офлайн-проверке и, по результату контрольного запуска участника, в Colab с GuardedQwen. Dataset B не предоставлен, результаты на нем не заявляем.
+
+Подробные результаты и разбор ошибок: [отчет](docs/acceptance.md), [проверка Dataset C](docs/dataset_c_ui_acceptance.md), исходные отчеты в `reports/`.
+
+## Воспроизводимость
 
 ```bash
 python -m pip install -e . pytest
 python -m pytest -q
 python -m evidence_rag.release reports/source_manifest.json
-python scripts/evaluate.py
-python -m evidence_rag.api --data-dir examples/demo/documents --index-dir index/demo --offline
+python scripts/evaluate.py --data datasets/Dataset_A.zip --questions eval/questions.jsonl --out runs/benchmark --ml --external
 ```
 
-В другом терминале:
+Без `--ml` — baseline BM25. `--external` разрешает только явные публичные запросы из разметки.
 
-```bash
-curl -X POST http://127.0.0.1:8000/index
-curl http://127.0.0.1:8000/health
-curl -X POST http://127.0.0.1:8000/ask -H 'Content-Type: application/json' -d '{"question":"Какой срок хранения талонов?"}'
-```
-
-Ответ на синтетическом примере: 17 суток с источником DEMO-001. Вопрос о высоте Эвереста без разрешенного публичного запроса должен получить отказ. Офлайн-режим использует BM25 и экстрактивный генератор, не LLM. Локальный HTML: http://127.0.0.1:8000/.
-
-## Основной режим (CPU, E5 + GuardedQwen)
-
-```bash
-python -m pip install -e '.[ml]'
-python -m evidence_rag.api --data-dir examples/demo/documents --index-dir index/demo-ml
-```
-
-Инициализация моделей требует интернета и времени. Версии закреплены в `configs/model_revisions.json`. В Colab откройте `notebooks/Final_CPU_Widgets.ipynb`, выполните ячейки последовательно. Для проверочного режима без моделей в ячейке 2 можно определить `RUN_ML=False`. Источники и статусы выводятся прямо в форме, без публичного туннеля.
-
-## Новый корпус / закрытый Dataset C
-
-Укажите свою папку DOCX/TXT/MD или ZIP и новый пустой индекс (в Colab — добавьте соответствующий путь в конфигурацию `datasets` ячейки 2):
-
-```bash
-DATA_DIR=/path/to/documents INDEX_DIR=/path/to/new-index python -m evidence_rag.api --port 8000
-```
-
-Вызовите POST /index, затем GET /health. Для каталога `documents/` соседний manifest.jsonl используется при наличии. Поддерживаются source_id, имя файла, блок, точная цитата. Код, промпты, параметры, ревизии моделей не нужно менять при смене корпуса.
-
-## Скрипт оценки и метрики
-
-```bash
-python scripts/evaluate.py --data /path/to/corpus --questions /path/to/questions.jsonl --out runs/benchmark --ml
-```
-
-Формат JSONL показан в `eval/questions.jsonl`. При `--ml` сравниваются BM25, dense и hybrid по Recall@5, MRR@5 и nDCG@5; ответы и цитаты сохраняются отдельно для проверки. Без `--ml` только BM25 + extractive. `--external` разрешает только явно указанные `public_query` в разметке. Агрегаты предыдущего эксперимента на закрытых данных: [reports/public_metrics.md](reports/public_metrics.md). Результаты не являются закрытой оценкой заказчика. Dataset C проверен по сообщению участника в Colab; официальный Dataset B еще не проверен.
-
-## Архитектура и конфиденциальность
-
-[Архитектура](docs/architecture.md). В API передавайте вопрос и (опционально) отдельный публичный запрос для Wikipedia: `public_query`. Не передавайте туда корпоративные сведения. Исходники моделей загружаются публично с Hugging Face на закрепленных ревизиях. Локальные документы не передаются внешнему адаптеру. API по умолчанию слушает loopback; **не выставляйте его наружу** без контроля доступа. Не публикуйте отчеты с цитатами, исходные данные, кэши или ключи.
-
-Содержание репозитория: `src/` — ядро и API; `tests/` — автоматические тесты; `notebooks/` — основной UI; `scripts/` — оценка и диагностика; `examples/` и `eval/` — синтетические материалы; `configs/` — ревизии моделей. История публичного репозитория начинается с очищенного снимка рабочей версии, без закрытой истории разработки. Лицензия на повторное использование кода отдельно не выбрана.
+`src/` — ядро и API; `configs/` — параметры и ревизии; `datasets/` — исходные учебные архивы и SHA-256; `eval/` — разметка; `tests/` — тесты; `notebooks/` — Colab; `reports/` — результаты экспериментов; `scripts/` — оценка и диагностика. Закрытый B, индексы, кеши и ключи в репозиторий не входят.

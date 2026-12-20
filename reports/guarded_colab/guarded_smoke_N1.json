@@ -1,0 +1,12 @@
+{
+  "status": "insufficient_evidence",
+  "answer": "Недостаточно подтвержденных данных для ответа.",
+  "citations": [],
+  "external_status": "disabled",
+  "mode": "qwen_guarded",
+  "diagnostic": {
+    "reason": "insufficient_lexical_support",
+    "eligible_count": 0,
+    "candidate_count": 8
+  }
+}

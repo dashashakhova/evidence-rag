@@ -11,7 +11,7 @@ from evidence_rag.guarded_selector import GuardedQwen
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('--data',default=str(ROOT/'examples/demo/documents'))
+    p.add_argument('--data',default=str(ROOT/'datasets/Dataset_A.zip'))
     p.add_argument('--questions',default=str(ROOT/'eval/questions.jsonl'))
     p.add_argument('--out',default='runs/benchmark')
     p.add_argument('--ml',action='store_true',help='Use E5 hybrid and GuardedQwen on CPU')

@@ -1,0 +1,49 @@
+{
+  "documents": 8,
+  "chunks": 8,
+  "processed": [
+    {
+      "id": "C-GUEST-001",
+      "path": "Dataset_C/documents/C-GUEST-001.docx",
+      "chunks": 1
+    },
+    {
+      "id": "C-HALL-001",
+      "path": "Dataset_C/documents/C-HALL-001.docx",
+      "chunks": 1
+    },
+    {
+      "id": "C-KIT-001",
+      "path": "Dataset_C/documents/C-KIT-001.docx",
+      "chunks": 1
+    },
+    {
+      "id": "C-LOAD-001",
+      "path": "Dataset_C/documents/C-LOAD-001.docx",
+      "chunks": 1
+    },
+    {
+      "id": "C-REC-001",
+      "path": "Dataset_C/documents/C-REC-001.docx",
+      "chunks": 1
+    },
+    {
+      "id": "C-ROOM-001",
+      "path": "Dataset_C/documents/C-ROOM-001.docx",
+      "chunks": 1
+    },
+    {
+      "id": "C-STORE-001",
+      "path": "Dataset_C/documents/C-STORE-001.docx",
+      "chunks": 1
+    },
+    {
+      "id": "C-STREAM-001",
+      "path": "Dataset_C/documents/C-STREAM-001.docx",
+      "chunks": 1
+    }
+  ],
+  "errors": [],
+  "chunk_size": 1500,
+  "overlap": 250
+}

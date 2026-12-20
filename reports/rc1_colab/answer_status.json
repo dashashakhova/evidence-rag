@@ -1,0 +1,20 @@
+{
+  "answerable": {
+    "n": 16,
+    "answered": 0,
+    "refused": 16,
+    "generation_unavailable": 0
+  },
+  "unanswerable": {
+    "n": 4,
+    "answered": 0,
+    "refused": 4,
+    "generation_unavailable": 0
+  },
+  "external": {
+    "n": 2,
+    "answered": 0,
+    "refused": 2,
+    "generation_unavailable": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "dataset_sha256": "519d63fa8ad8f01befdb6b4538f4566a78adfcb8913fd22f19a461ed8ce115a6",
+  "documents": 88,
+  "chunks": 1462,
+  "engine": "bm25 + within-top-doc expansion + lexical extractive selector",
+  "evaluated": 20,
+  "answerable_returned": 14,
+  "answerable_total": 16,
+  "gold_document_matches": 14,
+  "exact_source_quotes": 14,
+  "total_quotes": 14,
+  "unanswerable_refusals": 4,
+  "unanswerable_total": 4,
+  "external_not_run": 2,
+  "by_split": {
+    "dev": {
+      "answerable:answered": 6,
+      "unanswerable:insufficient_evidence": 1
+    },
+    "test": {
+      "answerable:answered": 8,
+      "answerable:insufficient_evidence": 2,
+      "unanswerable:insufficient_evidence": 3
+    }
+  },
+  "seconds_total": 3.436223680000012,
+  "median_seconds": 0.14257301600000005
+}
